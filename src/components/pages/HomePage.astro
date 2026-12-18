@@ -206,15 +206,15 @@ const profileJsonLd = {
       <article class="mt-12 grid gap-10 rounded-[1.75rem] border border-panel-line bg-panel p-6 text-on-panel sm:p-10 md:grid-cols-[1.4fr_1fr] md:items-end md:p-12">
         <div>
           <p class="inline-flex items-center gap-2 rounded-md bg-xp px-2.5 py-1 text-sm font-semibold text-on-xp">
-            <span class="size-2 bg-on-xp motion-safe:animate-pulse" aria-hidden="true" />
-            {t.inProgress}
+            <span class="size-2 bg-on-xp" aria-hidden="true" />
+            {t.inProduction}
           </p>
-          <h3 class="mt-6 text-[clamp(2.5rem,6vw,4.25rem)] font-extrabold tracking-[-0.035em]">Achalote</h3>
-          <p class="mt-4 max-w-lg text-lg text-on-panel-soft">{t.achaloteSummary}</p>
+          <h3 class="mt-6 text-[clamp(2.5rem,6vw,4.25rem)] font-extrabold tracking-[-0.035em]">EHCloset</h3>
+          <p class="mt-4 max-w-lg text-lg text-on-panel-soft">{t.ehclosetSummary}</p>
         </div>
         <div>
           <dl class="border-b border-on-panel/20">
-            {t.achaloteStats.map((stat) => (
+            {t.ehclosetStats.map((stat) => (
               <div class="flex items-baseline justify-between gap-4 border-t border-on-panel/20 py-3">
                 <dt class="text-on-panel-soft">{stat.label}</dt>
                 <dd class="font-display text-xl font-bold">{stat.value}</dd>
@@ -223,12 +223,43 @@ const profileJsonLd = {
           </dl>
           <ExternalLink
             locale={locale}
-            href="https://achalote.com.br"
+            href="https://www.ehcloset.com"
             class="on-panel-focus mt-6 block rounded-xl bg-xp px-5 py-3 text-center font-semibold text-on-xp hover:opacity-90"
+          >
+            {t.visitEhcloset}
+          </ExternalLink>
+          <a href={projectPath('ehcloset')} class="on-panel-focus mt-4 block text-center font-semibold underline underline-offset-4 hover:text-xp">
+            {t.howItWasBuilt}
+          </a>
+        </div>
+      </article>
+
+      <article class="mt-8 grid gap-10 rounded-[1.75rem] border border-line p-6 sm:p-10 md:grid-cols-[1.4fr_1fr] md:items-end md:p-12">
+        <div>
+          <p class="inline-flex items-center gap-2 rounded-md border border-line px-2.5 py-1 text-sm font-semibold text-ink-soft">
+            <span class="size-2 bg-accent motion-safe:animate-pulse" aria-hidden="true" />
+            {t.inProgress}
+          </p>
+          <h3 class="mt-6 text-[clamp(2.5rem,6vw,4.25rem)] font-extrabold tracking-[-0.035em]">Achalote</h3>
+          <p class="mt-4 max-w-lg text-lg text-ink-soft">{t.achaloteSummary}</p>
+        </div>
+        <div>
+          <dl class="border-b border-line">
+            {t.achaloteStats.map((stat) => (
+              <div class="flex items-baseline justify-between gap-4 border-t border-line py-3">
+                <dt class="text-ink-soft">{stat.label}</dt>
+                <dd class="font-display text-xl font-bold">{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <ExternalLink
+            locale={locale}
+            href="https://achalote.com.br"
+            class="mt-6 block rounded-xl bg-cta px-5 py-3 text-center font-semibold text-on-cta hover:opacity-90"
           >
             {t.visitAchalote}
           </ExternalLink>
-          <a href={projectPath('achalote')} class="on-panel-focus mt-4 block text-center font-semibold underline underline-offset-4 hover:text-xp">
+          <a href={projectPath('achalote')} class="text-link mt-4 block text-center">
             {t.howItIsBuilt}
           </a>
         </div>

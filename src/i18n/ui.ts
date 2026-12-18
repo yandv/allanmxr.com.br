@@ -52,7 +52,16 @@ const pt = {
   readCase: 'Ler o case',
 
   projectsTitle: 'Projetos meus',
-  projectsLead: 'O que construo fora do expediente, quase sempre por curiosidade com dados públicos.',
+  projectsLead: 'O que construo fora do expediente, entre produtos em produção e curiosidade com dados públicos.',
+  inProduction: 'Em produção',
+  ehclosetSummary:
+    'Catálogo público de moda com afiliados, admin mobile-first com cache IndexedDB e ETag, bot de WhatsApp em Durable Objects e monitor de estoque em produção.',
+  ehclosetStats: [
+    { label: 'Peças ativas', value: '1.460+' },
+    { label: 'Arquitetura', value: '4 Workers' },
+    { label: 'Orçamento', value: '150 KB gzip' },
+  ],
+  visitEhcloset: 'Acessar o EHCloset',
   inProgress: 'Em construção',
   achaloteSummary:
     'Para o investidor pessoa física achar imóvel de leilão com o desconto já calculado, histórico de preço e alerta quando aparece um lote que vale a pena.',
@@ -185,7 +194,16 @@ const en: typeof pt = {
   readCase: 'Read the case study',
 
   projectsTitle: 'My own projects',
-  projectsLead: 'What I build after hours, almost always out of curiosity about public data.',
+  projectsLead: 'What I build after hours, from production products to public data projects.',
+  inProduction: 'In production',
+  ehclosetSummary:
+    'Production fashion affiliate catalog, mobile-first admin with IndexedDB + ETag caching, WhatsApp bot on Durable Objects and automated stock monitoring.',
+  ehclosetStats: [
+    { label: 'Active items', value: '1,460+' },
+    { label: 'Architecture', value: '4 Workers' },
+    { label: 'Bundle budget', value: '150 KB gzip' },
+  ],
+  visitEhcloset: 'Visit EHCloset',
   inProgress: 'In progress',
   achaloteSummary:
     'Helps individual investors find auctioned real estate with the discount already calculated, price history and alerts when a worthwhile lot shows up.',
