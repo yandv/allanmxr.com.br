@@ -5,8 +5,8 @@ export const profile = {
   shortName: 'Allan Marcelino',
   role: { pt: 'Engenheiro de Software Sênior', en: 'Senior Software Engineer' },
   summary: {
-    pt: 'Engenheiro de Software Sênior com mais de 4 anos de experiência construindo sistemas de ponta a ponta, de APIs e bancos de dados a front-end e infraestrutura. Hoje construo produtos SaaS sobre Cloudflare Workers e PostgreSQL na Great Softwares, com edição colaborativa em tempo real, agentes de IA, registro de domínios e cobrança recorrente. Antes, desenvolvi APIs em NestJS e Spring integradas ao SAP para clientes industriais, fluxos de identidade e acesso em Azure e OpenShift e análises de dados de saúde pública na Fiocruz. Bacharel em Ciência da Computação pela UFRRJ, com pós-graduação em Ciência de Dados.',
-    en: 'Senior Software Engineer with more than 4 years of experience building systems end to end, from APIs and databases to front-end and infrastructure. At Great Softwares I build SaaS products on Cloudflare Workers and PostgreSQL, with real time collaborative editing, AI agents, domain registration and recurring billing. Before that, I developed NestJS and Spring APIs integrated with SAP for industrial clients, identity and access flows on Azure and OpenShift, and public health data analysis at Fiocruz. BSc in Computer Science from UFRRJ, with a graduate program in Data Science.',
+    pt: 'Engenheiro de Software Sênior Full Stack e Backend com mais de 4 anos de experiência construindo sistemas distribuídos de ponta a ponta em TypeScript, Node.js, React, PostgreSQL e Java (Spring Boot). Hoje construo os produtos SaaS da Great Softwares (Cloudflare Workers, Next.js e PostgreSQL), com edição colaborativa em tempo real, agentes de IA generativa (MCP), registro de domínios e pagamentos recorrentes. Antes, desenvolvi microsserviços em NestJS e Spring Boot integrados ao SAP na DBServer, fluxos de IAM/CIAM em Azure e OpenShift na Netbr e análises de dados de saúde pública na Fiocruz. Bacharel em Ciência da Computação (UFRRJ) com pós-graduação em Ciência de Dados.',
+    en: 'Senior Full Stack & Backend Software Engineer with 4+ years of experience building distributed systems end to end with TypeScript, Node.js, React, PostgreSQL and Java (Spring Boot). At Great Softwares I build SaaS products on Cloudflare Workers, Next.js and PostgreSQL, with real-time collaborative editing, generative AI agents (MCP), domain registration and recurring payments. Previously built NestJS and Spring Boot microservices integrated with SAP at DBServer, IAM/CIAM flows on Azure and OpenShift at Netbr, and public health data analytics at Fiocruz. BSc in Computer Science (UFRRJ) with a graduate specialization in Data Science.',
   },
   city: 'Barueri',
   region: 'SP',
@@ -241,15 +241,32 @@ export const scrapers: Scraper[] = [
 
 export const skills: { area: Text; items: Text[] }[] = [
   { area: { pt: 'Linguagens', en: 'Programming languages' }, items: ['TypeScript', 'JavaScript', 'Java', 'Python', 'SQL', 'C#', 'Go', 'R'] },
-  { area: 'Front-end', items: ['React', 'Next.js', 'TanStack Start', 'Astro', 'Tailwind CSS', 'SCSS', 'React Hook Form'] },
-  { area: 'Back-end', items: ['Node.js', 'NestJS', 'Spring Boot', '.NET', 'Hono', 'REST', 'SOAP', 'OpenAPI', 'Kysely', 'Zod'] },
+  { area: 'Front-end', items: ['React', 'Next.js', 'React Native (Expo)', 'TanStack Start', 'Astro', 'Tailwind CSS', 'SCSS', 'React Hook Form'] },
+  {
+    area: 'Back-end',
+    items: [
+      'Node.js',
+      'NestJS',
+      'Spring Boot',
+      '.NET',
+      'Hono',
+      'REST',
+      'SOAP',
+      'OpenAPI',
+      'Kysely',
+      'Zod',
+      { pt: 'Microsserviços', en: 'Microservices' },
+      { pt: 'Arquitetura Hexagonal', en: 'Hexagonal Architecture' },
+      'CQRS',
+    ],
+  },
   {
     area: { pt: 'Integrações', en: 'Integrations' },
     items: ['SAP ERP', 'SAP MII', 'Pix', 'Pix Automático', 'Boleto', 'Webhooks', 'EPP'],
   },
   {
-    area: { pt: 'Cloud e DevOps', en: 'Cloud and DevOps' },
-    items: ['Cloudflare Workers', 'Durable Objects', 'AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'k3s', 'OpenShift', 'CI/CD', 'GitHub Actions', 'Linux', 'Grafana', 'OpenTelemetry'],
+    area: { pt: 'Cloud, DevOps e Testes', en: 'Cloud, DevOps and Testing' },
+    items: ['Cloudflare Workers', 'Durable Objects', 'AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'k3s', 'OpenShift', 'CI/CD', 'GitHub Actions', 'Vitest', 'Playwright', 'Linux', 'Grafana', 'OpenTelemetry'],
   },
   {
     area: { pt: 'Dados e mensageria', en: 'Data and messaging' },
@@ -261,7 +278,7 @@ export const skills: { area: Text; items: Text[] }[] = [
   },
   {
     area: { pt: 'IA e ciência de dados', en: 'AI and data science' },
-    items: ['LLMs', 'RAG', { pt: 'Agentes', en: 'Agents' }, { pt: 'Servidores MCP', en: 'MCP servers' }, 'Evals', 'Pandas', 'Scikit-learn', 'R Shiny', { pt: 'Clusterização', en: 'Clustering' }],
+    items: [{ pt: 'IA Generativa', en: 'Generative AI' }, 'LLMs', 'RAG', { pt: 'Agentes de IA', en: 'AI Agents' }, { pt: 'Servidores MCP', en: 'MCP Servers' }, 'Evals', 'Pandas', 'Scikit-learn', 'R Shiny', { pt: 'Clusterização', en: 'Clustering' }],
   },
 ];
 

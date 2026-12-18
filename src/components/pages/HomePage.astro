@@ -74,19 +74,19 @@ const profileJsonLd = {
   description={t.homeDescription}
   jsonLd={profileJsonLd}
 >
-  <section class="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-8 pb-20 sm:px-6 md:grid-cols-[1.2fr_1fr] md:gap-14 md:pt-16 md:pb-28">
+  <section class="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-6 pb-16 sm:px-6 md:grid-cols-[1.2fr_1fr] md:gap-12 md:pt-10 md:pb-20">
     <div>
       <p class="text-lg text-ink-soft">
         {t.heroGreeting} <strong class="font-semibold text-ink">{role}</strong> {t.heroPlace(place)}
       </p>
-      <h1 class="mt-4 text-[clamp(3rem,7.6vw,5.25rem)] leading-[0.98] font-extrabold tracking-[-0.035em]">{t.heroTitle}</h1>
-      <p class="mt-7 max-w-[34rem] text-lg text-ink-soft">{t.heroSummary}</p>
-      <ul class="mt-6 flex max-w-[34rem] flex-wrap gap-2" aria-label={t.focusLabel}>
+      <h1 class="mt-3 text-[clamp(2.5rem,5.6vw,4.35rem)] leading-[0.98] font-extrabold tracking-[-0.035em]">{t.heroTitle}</h1>
+      <p class="mt-5 max-w-[34rem] text-lg text-ink-soft">{t.heroSummary}</p>
+      <ul class="mt-5 flex max-w-[34rem] flex-wrap gap-2" aria-label={t.focusLabel}>
         {t.heroFocus.map((focus) => (
           <li class="rounded-md border border-line bg-surface px-2.5 py-1 text-sm font-semibold">{focus}</li>
         ))}
       </ul>
-      <div class="mt-9 flex flex-wrap items-center gap-3">
+      <div class="mt-6 flex flex-wrap items-center gap-3">
         <details id="resume-menu" class="group relative">
           <summary class="flex cursor-pointer list-none items-center gap-2 rounded-xl bg-cta px-6 py-3 font-semibold text-on-cta hover:opacity-90 [&::-webkit-details-marker]:hidden">
             {t.downloadResume}
@@ -113,7 +113,7 @@ const profileJsonLd = {
         <a href={`mailto:${profile.email}`} class="rounded-xl border border-ink px-6 py-3 font-semibold hover:bg-surface">{t.talkToMe}</a>
         <a href="/resume" class="text-link sm:px-2">{t.viewResume}</a>
       </div>
-      <p class="mt-8 flex max-w-[34rem] items-start gap-3 text-ink-soft">
+      <p class="mt-5 flex max-w-[34rem] items-start gap-3 text-ink-soft">
         <span class="mt-[0.55rem] size-2 shrink-0 bg-accent" aria-hidden="true"></span>
         {t.heroInvite}
       </p>

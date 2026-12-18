@@ -13,10 +13,10 @@ resume:
   end: 2025-12
   order: 5
   bullets:
-    - Optimized SQL queries and applied CQRS to Randon's critical APIs, handling more than 50 thousand daily transactions, cutting response time by up to 95%.
-    - Developed NestJS microservices and React frontends integrated with SAP ERP, SAP MII and legacy systems over REST and SOAP.
+    - Optimized SQL queries and applied CQRS to Randon's critical APIs (50k+ daily transactions), cutting response time by up to 95%.
+    - Developed TypeScript/Node.js (NestJS) microservices and React frontends integrated with SAP ERP, SAP MII and legacy systems over REST and SOAP.
     - Refactored Mills monoliths into decoupled services with Java (Spring Boot) and .NET, with CI/CD pipelines on Azure DevOps.
-    - Integrated authentication and authorization with Keycloak and applied SOLID and Clean Architecture to new APIs.
+    - Integrated authentication and authorization with Keycloak (OAuth2/OIDC) and applied SOLID and Clean Architecture to new APIs.
 ---
 
 ## What I did

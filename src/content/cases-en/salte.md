@@ -16,11 +16,10 @@ resume:
   sideProject: true
   order: 3
   bullets:
-    - Lead the architecture of a clinic management platform that is multi-tenant per clinic and whitelabel per brand, built with Hono on Cloudflare Workers and PostgreSQL through Hyperdrive, with the same Workers serving several brands by domain.
-    - Structured clinic finance on an append-only ledger, with accounts payable and receivable, cash register, professional payouts and a bank account via Woovi with Pix and boleto.
-    - Organized health insurance billing into claims and monthly batches reconciled in accounts receivable, plus platform billing with plans, subscriptions, checkout and coupons.
-    - Drove the Expo mobile app for iOS and Android on the same API, with MFA sign in, chat with the agents and consultation transcription.
-    - Developed the clinical AI, an evidence engine with LLMs and hybrid search that cites its source or abstains, measured by evals, and an agent that operates the clinic's web systems through chat.
+    - Lead the full-stack architecture of a multi-tenant, whitelabel clinic ERP in TypeScript, React (TanStack Start), Hono/Cloudflare Workers and PostgreSQL; redesigned rate limiting cutting authenticated latency from 335 ms to 45 ms (-87%).
+    - Structured clinic finance on an append-only ledger (AP/AR, batch payouts, Woovi bank account with Pix/boleto and transaction PIN), health insurance claims billing and SaaS subscriptions.
+    - Drove the React Native (Expo) mobile app for iOS and Android on the same API, with MFA sign-in, AI agent chat and consultation transcription.
+    - Built the clinical AI (generative AI/LLMs, RAG and hybrid search) that cites sources or abstains — measured by golden-set evals — plus an agent operating the clinic's web systems via chat.
 ---
 
 ## Context

@@ -13,10 +13,10 @@ resume:
   end: 2025-12
   order: 5
   bullets:
-    - Otimizei consultas SQL e apliquei CQRS nas APIs críticas da Randon, com mais de 50 mil transações diárias, reduzindo o tempo de resposta em até 95%.
-    - Desenvolvi microsserviços em NestJS e frontends em React integrados ao SAP ERP, ao SAP MII e a sistemas legados por REST e SOAP.
+    - Otimizei consultas SQL e apliquei CQRS nas APIs críticas da Randon (>50 mil transações diárias), reduzindo o tempo de resposta em até 95%.
+    - Desenvolvi microsserviços em TypeScript/Node.js (NestJS) e front-ends em React integrados ao SAP ERP, SAP MII e sistemas legados via REST e SOAP.
     - Refatorei monolitos da Mills em serviços desacoplados com Java (Spring Boot) e .NET, com pipelines de CI/CD no Azure DevOps.
-    - Integrei autenticação e autorização com Keycloak e segui SOLID e Clean Architecture nas novas APIs.
+    - Integrei autenticação e autorização com Keycloak (OAuth2/OIDC) e apliquei SOLID e Clean Architecture nas novas APIs.
 ---
 
 ## O que eu fiz

@@ -19,11 +19,11 @@ resume:
   start: 2026-02
   order: 1
   bullets:
-    - Built the company's three products end to end (Great Pages, Great Apps and Great Domains), from the Hono API on Cloudflare Workers and PostgreSQL to the Next.js visual editor.
-    - Developed real time collaborative editing for the page editor with Durable Objects and WebSocket, keeping state in SQLite at the edge and measuring write cost in tests.
-    - Created an MCP server that lets AI agents control pages, blogs, quizzes and slides, with OAuth, scopes and server verified confirmation for writes.
-    - Implemented the Great Domains registrar from scratch, with OpenSRS and .br domains over EPP at Registro.br, and orders protected by idempotency and conditional state transitions.
-    - Integrated billing with Pix Automático, boleto, cards and affiliates using Stripe, Woovi and Vindi, reconciling mandates and invoices.
+    - Built the company's three SaaS products end to end (Great Pages, Great Apps and Great Domains) in TypeScript, Node.js/Cloudflare Workers (Hono), PostgreSQL and React/Next.js, using hexagonal architecture and automated tests (Vitest).
+    - Developed real-time collaborative editing for the page editor with Durable Objects, WebSocket and edge SQLite, cutting write cost on page reopens from 659 to 2 rows written (-99%).
+    - Created an MCP server enabling generative AI agents to control pages, blogs, quizzes and slides, with OAuth2, scopes and server-verified write confirmation.
+    - Implemented the Great Domains registrar from scratch (OpenSRS and .br domains over EPP at Registro.br), with a state machine, idempotency and conditional state transitions.
+    - Integrated recurring billing (Pix Automático, boleto, cards and affiliates) across Stripe, Woovi and Vindi with automated mandate and invoice reconciliation.
 ---
 
 ## Context

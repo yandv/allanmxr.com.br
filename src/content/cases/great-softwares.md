@@ -19,11 +19,11 @@ resume:
   start: 2026-02
   order: 1
   bullets:
-    - Construí de ponta a ponta os três produtos da empresa (Great Pages, Great Apps e Great Domains), da API em Hono sobre Cloudflare Workers e PostgreSQL ao editor visual em Next.js.
-    - Desenvolvi a edição colaborativa em tempo real do editor de páginas com Durable Objects e WebSocket, com estado em SQLite na borda e custo de escrita medido por teste.
-    - Criei um servidor MCP para agentes de IA controlarem páginas, blogs, quizzes e apresentações, com OAuth, escopos e confirmação das escritas verificada pelo servidor.
-    - Implementei o registrador Great Domains do zero, com OpenSRS e domínios .br via EPP no Registro.br, e pedidos protegidos por idempotência e transições condicionais.
-    - Integrei a cobrança com Pix Automático, boleto, cartão e afiliados usando Stripe, Woovi e Vindi, com conciliação dos mandatos e faturas.
+    - Construí de ponta a ponta os três produtos SaaS da empresa (Great Pages, Great Apps e Great Domains) em TypeScript, Node.js/Cloudflare Workers (Hono), PostgreSQL e React/Next.js, com arquitetura hexagonal e testes automatizados (Vitest).
+    - Desenvolvi a edição colaborativa em tempo real do editor de páginas com Durable Objects, WebSocket e SQLite na borda, reduzindo o custo de escrita em reaberturas de 659 para 2 linhas gravadas (-99%).
+    - Criei um servidor MCP para agentes de IA generativa operarem páginas, blogs, quizzes e apresentações, com OAuth2, escopos e confirmação de escritas verificada pelo servidor.
+    - Implementei o registrador Great Domains do zero (OpenSRS e domínios .br via EPP no Registro.br), com máquina de estados, idempotência e transições condicionais.
+    - Integrei o billing recorrente (Pix Automático, boleto, cartão e afiliados) com Stripe, Woovi e Vindi, garantindo conciliação automática de mandatos e faturas.
 ---
 
 ## O contexto

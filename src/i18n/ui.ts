@@ -29,14 +29,14 @@ const pt = {
   draftNotice: 'Rascunho: só aparece no ambiente local.',
 
   homeDescription:
-    'Allan Marcelino, Engenheiro de Software Sênior fullstack em Barueri/SP. Backend, pagamentos, IA e Cloudflare, com Java/Spring, Node e React no histórico.',
+    'Allan Marcelino, Engenheiro de Software Sênior Full Stack e Backend em Barueri/SP. TypeScript, Node.js, React, PostgreSQL, Java/Spring, pagamentos, IA e Cloudflare.',
   heroGreeting: 'Oi, eu sou o Allan.',
   heroPlace: (place: string) => `em ${place}.`,
   heroTitle: 'Construo produtos que aguentam produção.',
   heroSummary:
-    'Meu foco é backend, pagamentos, IA e Cloudflare, com Java/Spring, Node e React no histórico. Hoje construo os produtos da Great Softwares de ponta a ponta. Comecei adolescente, mantendo um servidor de Minecraft no PC de casa.',
+    'Meu foco é backend e full stack com TypeScript, Node.js, React, PostgreSQL, pagamentos, IA e Cloudflare, com Java/Spring no histórico. Hoje construo os produtos da Great Softwares de ponta a ponta. Comecei adolescente, mantendo um servidor de Minecraft no PC de casa.',
   focusLabel: 'Foco',
-  heroFocus: ['Backend', 'Pagamentos', 'IA', 'Cloudflare', 'Java/Spring', 'Node', 'React'],
+  heroFocus: ['Full Stack', 'TypeScript', 'Node.js', 'React', 'PostgreSQL', 'Java/Spring', 'Pagamentos', 'IA', 'Cloudflare'],
   heroInvite: 'Gosto de conversar sobre produto, arquitetura e bons desafios. Me chama.',
   downloadResume: 'Baixar currículo',
   talkToMe: 'Falar comigo',
@@ -97,7 +97,7 @@ const pt = {
   downloadPdfIn: 'Baixar PDF em português',
   summaryTitle: 'Resumo Profissional',
   experienceTitle: 'Experiência Profissional',
-  sideProject: '(projeto paralelo)',
+  sideProject: '(projeto paralelo · part-time, grupo do CTO da Great)',
   resumeEducationTitle: 'Formação Acadêmica',
   thesis: 'TCC',
   resumeProjectsTitle: 'Projetos',
@@ -162,14 +162,14 @@ const en: typeof pt = {
   draftNotice: 'Draft: only visible locally.',
 
   homeDescription:
-    'Allan Marcelino, Senior Software Engineer working fullstack, based in Barueri, Brazil. Backend, payments, AI and Cloudflare, with Java/Spring, Node and React in my background.',
+    'Allan Marcelino, Senior Full Stack & Backend Software Engineer based in Barueri, Brazil. TypeScript, Node.js, React, PostgreSQL, Java/Spring, payments, AI and Cloudflare.',
   heroGreeting: "Hi, I'm Allan.",
   heroPlace: (place: string) => `based in ${place}.`,
   heroTitle: 'I build products that hold up in production.',
   heroSummary:
-    "I focus on backend, payments, AI and Cloudflare, with Java/Spring, Node and React in my background. Today I build Great Softwares' products end to end. I started as a teenager, running a Minecraft server on my home PC.",
+    "I focus on backend and full stack with TypeScript, Node.js, React, PostgreSQL, payments, AI and Cloudflare, with Java/Spring in my background. Today I build Great Softwares' products end to end. I started as a teenager, running a Minecraft server on my home PC.",
   focusLabel: 'Focus',
-  heroFocus: ['Backend', 'Payments', 'AI', 'Cloudflare', 'Java/Spring', 'Node', 'React'],
+  heroFocus: ['Full Stack', 'TypeScript', 'Node.js', 'React', 'PostgreSQL', 'Java/Spring', 'Payments', 'AI', 'Cloudflare'],
   heroInvite: 'Always happy to talk about product, architecture and hard problems.',
   downloadResume: 'Download resume',
   talkToMe: 'Get in touch',
@@ -230,7 +230,7 @@ const en: typeof pt = {
   downloadPdfIn: 'Download PDF in English',
   summaryTitle: 'Professional Summary',
   experienceTitle: 'Professional Experience',
-  sideProject: '(side project)',
+  sideProject: '(part-time side project · Great CTO venture)',
   resumeEducationTitle: 'Education',
   thesis: 'Thesis',
   resumeProjectsTitle: 'Projects',

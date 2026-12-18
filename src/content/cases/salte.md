@@ -16,11 +16,10 @@ resume:
   sideProject: true
   order: 3
   bullets:
-    - Lidero a arquitetura de uma plataforma de gestão para clínicas multi-tenant por clínica e whitelabel por marca, em Hono sobre Cloudflare Workers e PostgreSQL via Hyperdrive, com os mesmos Workers servindo várias marcas pelo domínio.
-    - Estruturei o financeiro da clínica sobre um livro-razão append-only, com contas a pagar e receber, caixa, repasse a profissionais e conta bancária via Woovi com Pix e boleto.
-    - Organizei o faturamento de convênios em guias e lotes mensais conciliados em contas a receber, além do billing da plataforma com planos, assinaturas, checkout e cupons.
-    - Conduzi o app mobile em Expo para iOS e Android sobre a mesma API, com login com MFA, chat com os agentes e transcrição de consulta.
-    - Desenvolvi a IA clínica, um motor de evidência com LLMs e busca híbrida que cita a fonte ou se abstém, medido por evals, e um agente que opera os sistemas web da clínica por chat.
+    - Lidero a arquitetura full stack de um ERP multi-tenant e whitelabel para clínicas em TypeScript, React (TanStack Start), Hono/Cloudflare Workers e PostgreSQL; redesenhei o rate limiter reduzindo latência autenticada de 335 ms para 45 ms (-87%).
+    - Estruturei o financeiro em ledger append-only (contas a pagar/receber, repasse em lotes, conta bancária via Woovi com Pix/boleto e PIN transacional), faturamento de convênios e billing SaaS.
+    - Conduzi o app mobile em React Native (Expo) para iOS e Android sobre a mesma API, com MFA, chat com agentes de IA e transcrição de consultas.
+    - Desenvolvi a IA clínica (IA generativa/LLMs, RAG e busca híbrida) que cita a fonte ou se abstém — validada por evals de golden set — e um agente que opera os sistemas web da clínica por chat.
 ---
 
 ## O contexto

@@ -20,9 +20,9 @@ resume:
   sideProject: true
   order: 2
   bullets:
-    - Built the public payments API (Pix, Pix Automático, boleto, cards, subscriptions and links) with Hono, Kysely and PostgreSQL on Cloudflare Workers, integrated with Woovi, with an OpenAPI contract and Problem Details errors.
-    - Modeled money in a double entry ledger, with outbox based webhooks and periodic reconciliation against providers.
-    - Implemented NFS-e invoicing with isolated custody of the A1 certificate and mTLS through a dedicated container, plus the merchant dashboard and the @araute/js SDK.
+    - Serve as Tech Lead for the public payments API (Pix, Pix Automático, boleto, cards, subscriptions and links) in TypeScript, Hono, Kysely and PostgreSQL on Cloudflare Workers, with OpenAPI contracts, 3-layer idempotency and Playwright E2E tests.
+    - Modeled financial flows in a double-entry ledger with outbox-based webhooks and periodic reconciliation against payment providers.
+    - Implemented NFS-e electronic invoicing with isolated A1 certificate custody and mTLS in a dedicated Docker container, plus the React (TanStack Start) merchant dashboard and @araute/js SDK.
 ---
 
 ## Context

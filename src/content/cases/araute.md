@@ -20,9 +20,9 @@ resume:
   sideProject: true
   order: 2
   bullets:
-    - Construí a API pública de pagamentos (Pix, Pix Automático, boleto, cartão, assinaturas e links) em Hono, Kysely e PostgreSQL sobre Cloudflare Workers, integrada à Woovi, com contrato OpenAPI e erros em Problem Details.
-    - Modelei o dinheiro em livro-razão de partidas dobradas, com webhooks por outbox e conciliação periódica contra os provedores.
-    - Implementei a emissão de NFS-e com custódia isolada do certificado A1 e mTLS por container dedicado, além do painel do lojista e do SDK @araute/js.
+    - Atuo como Tech Lead da API pública de pagamentos (Pix, Pix Automático, boleto, cartão, assinaturas e links) em TypeScript, Hono, Kysely e PostgreSQL sobre Cloudflare Workers, com contrato OpenAPI, idempotência em 3 camadas e testes E2E em Playwright.
+    - Modelei a movimentação financeira em livro-razão de partidas dobradas (double-entry ledger), com webhooks via outbox pattern e conciliação periódica contra provedores.
+    - Implementei a emissão de NFS-e com custódia isolada do certificado A1 e mTLS em container Docker dedicado, além do painel do lojista em React (TanStack Start) e do SDK @araute/js.
 ---
 
 ## O contexto
