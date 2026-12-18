@@ -19,7 +19,7 @@ resume:
     - Lidero a arquitetura full stack de um ERP multi-tenant e whitelabel para clínicas em TypeScript, React (TanStack Start), Hono/Cloudflare Workers e PostgreSQL; redesenhei o rate limiter reduzindo latência autenticada de 335 ms para 45 ms (-87%).
     - Estruturei o financeiro em ledger append-only (contas a pagar/receber, repasse em lotes, conta bancária via Woovi com Pix/boleto e PIN transacional), faturamento de convênios e billing SaaS.
     - Conduzi o app mobile em React Native (Expo) para iOS e Android sobre a mesma API, com MFA, chat com agentes de IA e transcrição de consultas.
-    - Desenvolvi a IA clínica (IA generativa/LLMs, RAG e busca híbrida) que cita a fonte ou se abstém — validada por evals de golden set — e um agente que opera os sistemas web da clínica por chat.
+    - Desenvolvi a IA clínica (IA generativa/LLMs, RAG e busca híbrida) que cita a fonte ou se abstém, validada por evals de golden set, e um agente que opera os sistemas web da clínica por chat.
 ---
 
 ## O contexto

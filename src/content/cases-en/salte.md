@@ -19,7 +19,7 @@ resume:
     - Lead the full-stack architecture of a multi-tenant, whitelabel clinic ERP in TypeScript, React (TanStack Start), Hono/Cloudflare Workers and PostgreSQL; redesigned rate limiting cutting authenticated latency from 335 ms to 45 ms (-87%).
     - Structured clinic finance on an append-only ledger (AP/AR, batch payouts, Woovi bank account with Pix/boleto and transaction PIN), health insurance claims billing and SaaS subscriptions.
     - Drove the React Native (Expo) mobile app for iOS and Android on the same API, with MFA sign-in, AI agent chat and consultation transcription.
-    - Built the clinical AI (generative AI/LLMs, RAG and hybrid search) that cites sources or abstains — measured by golden-set evals — plus an agent operating the clinic's web systems via chat.
+    - Built the clinical AI (generative AI/LLMs, RAG and hybrid search) that cites sources or abstains, measured by golden-set evals, plus an agent operating the clinic's web systems via chat.
 ---
 
 ## Context
