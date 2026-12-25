@@ -58,7 +58,15 @@ export default {
       return redirect(url, 301, 'en');
     }
 
-    if (/\.[a-z0-9]+$/i.test(url.pathname)) return env.ASSETS.fetch(request);
+    if (/\.[a-z0-9]+$/i.test(url.pathname)) {
+      const asset = await env.ASSETS.fetch(request);
+      if (url.pathname.endsWith('.txt')) {
+        const response = new Response(asset.body, asset);
+        response.headers.set('Content-Type', 'text/plain; charset=utf-8');
+        return response;
+      }
+      return asset;
+    }
 
     const page = await fetchPage(request, env, preferredLang(request));
     const response = new Response(page.response.body, page.response);
