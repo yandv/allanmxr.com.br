@@ -38,7 +38,7 @@ const featuredStories = await Promise.all(
     .map(async (story) => ({ story, project: await getEntry(story.data.project) })),
 );
 
-const title = `${profile.shortName} · ${role}`;
+const title = `${profile.shortName} (allanmxr) · ${role}`;
 const pageUrl = new URL('/', Astro.site).href;
 const profileJsonLd = {
   '@context': 'https://schema.org',
@@ -48,12 +48,18 @@ const profileJsonLd = {
   name: title,
   description: t.homeDescription,
   inLanguage: t.htmlLang,
-  isPartOf: { '@type': 'WebSite', '@id': new URL('/#website', Astro.site).href, name: profile.name, url: new URL('/', Astro.site).href },
+  isPartOf: {
+    '@type': 'WebSite',
+    '@id': new URL('/#website', Astro.site).href,
+    name: 'allanmxr',
+    alternateName: [profile.name, 'ALLANMXR TECH', 'allanmxr.com.br'],
+    url: new URL('/', Astro.site).href,
+  },
   mainEntity: {
     '@type': 'Person',
     '@id': new URL('/#person', Astro.site).href,
     name: profile.name,
-    alternateName: ['allanmxr', profile.shortName],
+    alternateName: ['allanmxr', 'ALLANMXR TECH', profile.shortName],
     url: new URL('/', Astro.site).href,
     image: new URL('/og.png', Astro.site).href,
     jobTitle: role,

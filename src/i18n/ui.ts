@@ -26,12 +26,12 @@ const pt = {
   darkTheme: 'Tema escuro',
   ogImageAlt: 'Capa do site de Allan Marcelino com o título “Construo produtos que aguentam produção.” e um retrato em pixel art',
   opensInNewTab: '(abre em nova aba)',
-  footer: (year: number, name: string) => `© ${year} ${name}. Feito com Astro e servido pela Cloudflare.`,
+  footer: (year: number, name: string) => `© ${year} ${name} (allanmxr). Feito com Astro e servido pela Cloudflare.`,
   technologies: 'Tecnologias: ',
   draftNotice: 'Rascunho: só aparece no ambiente local.',
 
   homeDescription:
-    'Allan Marcelino, Engenheiro de Software Sênior Full Stack e Backend em Barueri/SP. TypeScript, Node.js, React, PostgreSQL, Java/Spring, pagamentos, IA e Cloudflare.',
+    'Allan Marcelino (allanmxr), Engenheiro de Software Sênior Full Stack e Backend. Sites, softwares sob medida, TypeScript, C#, Python, Rust, Java e nuvem.',
   heroGreeting: 'Oi, eu sou o Allan.',
   heroPlace: (place: string) => `em ${place}.`,
   heroTitle: 'Construo produtos que aguentam produção.',
@@ -54,7 +54,7 @@ const pt = {
   homeServicesAll: 'Ver todos os serviços e pedir orçamento',
 
   breadcrumbLabel: 'Navegação',
-  servicesSeoTitle: 'Serviços de Engenharia Backend, NFS-e e Pagamentos · Allan Marcelino',
+  servicesSeoTitle: 'Serviços de Engenharia, Sites e Backend · allanmxr',
   servicesSeoDescription:
     'Sites, softwares sob medida e backend (TypeScript, C#, Python, Rust, Java; AWS, Azure, Cloudflare, GCP): agências n8n/IA, NFS-e IBS/CBS e Pix/Stripe.',
   servicesEyebrow: 'Escopo fechado · Assíncrono · NFS-e PJ',
@@ -231,12 +231,12 @@ const en: typeof pt = {
   darkTheme: 'Dark theme',
   ogImageAlt: 'Cover of Allan Marcelino’s site with the Portuguese headline “Construo produtos que aguentam produção.” (I build products that hold up in production) and a pixel art portrait',
   opensInNewTab: '(opens in a new tab)',
-  footer: (year: number, name: string) => `© ${year} ${name}. Built with Astro and served by Cloudflare.`,
+  footer: (year: number, name: string) => `© ${year} ${name} (allanmxr). Built with Astro and served by Cloudflare.`,
   technologies: 'Technologies: ',
   draftNotice: 'Draft: only visible locally.',
 
   homeDescription:
-    'Allan Marcelino, Senior Full Stack & Backend Software Engineer based in Barueri, Brazil. TypeScript, Node.js, React, PostgreSQL, Java/Spring, payments, AI and Cloudflare.',
+    'Allan Marcelino (allanmxr), Senior Full Stack & Backend Software Engineer. Custom websites, software, TypeScript, C#, Python, Rust, Java and cloud.',
   heroGreeting: "Hi, I'm Allan.",
   heroPlace: (place: string) => `based in ${place}.`,
   heroTitle: 'I build products that hold up in production.',
@@ -259,7 +259,7 @@ const en: typeof pt = {
   homeServicesAll: 'See all services and request a quote',
 
   breadcrumbLabel: 'Breadcrumb',
-  servicesSeoTitle: 'Backend, Brazil NFS-e & Payments Engineering Services · Allan Marcelino',
+  servicesSeoTitle: 'Backend, Websites & Software Services · allanmxr',
   servicesSeoDescription:
     'Custom sites, software and backend (TypeScript, C#, Python, Rust, Java; AWS, Azure, Cloudflare, GCP): n8n/AI agencies, Brazil NFS-e IBS/CBS & Pix/Stripe.',
   servicesEyebrow: 'Fixed scope · Async-first · B2B invoice',

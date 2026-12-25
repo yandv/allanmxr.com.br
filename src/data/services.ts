@@ -56,8 +56,8 @@ export const services: ServiceOffer[] = [
       en: 'Fast websites and custom web software',
     },
     seoTitle: {
-      pt: 'Criação de Sites e Softwares Sob Medida · Allan Marcelino',
-      en: 'Custom Websites & Web Software · Allan Marcelino',
+      pt: 'Criação de Sites e Softwares Sob Medida · allanmxr',
+      en: 'Custom Websites & Web Software · allanmxr',
     },
     seoDescription: {
       pt: 'Sites rápidos e softwares sob medida para empresas de todo o Brasil, com atendimento remoto e base em Barueri/SP, Zona Oeste e Baixada Fluminense (RJ).',
@@ -161,8 +161,8 @@ export const services: ServiceOffer[] = [
       en: 'Node.js and TypeScript backend for no-code, n8n and AI agencies',
     },
     seoTitle: {
-      pt: 'Backend Node.js e TypeScript para Agências n8n e IA · Allan Marcelino',
-      en: 'Node.js & TypeScript Backend for n8n and AI Agencies · Allan Marcelino',
+      pt: 'Backend Node.js e TypeScript para Agências n8n e IA · allanmxr',
+      en: 'Node.js & TypeScript Backend for n8n and AI Agencies · allanmxr',
     },
     seoDescription: {
       pt: 'Braço técnico sênior em Node.js, TypeScript e Cloudflare para agências no-code, n8n, WhatsApp e IA. APIs, filas, webhooks e integrações em escopo fechado.',
@@ -266,8 +266,8 @@ export const services: ServiceOffer[] = [
       en: 'Brazil National NFS-e & Tax Reform (IBS/CBS · NT 009) Backend Integration',
     },
     seoTitle: {
-      pt: 'Integração NFS-e Nacional e Reforma Tributária IBS/CBS (NT 009) · Allan Marcelino',
-      en: 'Brazil National NFS-e & IBS/CBS Integration (NT 009) · Allan Marcelino',
+      pt: 'Integração NFS-e Nacional e Reforma Tributária IBS/CBS · allanmxr',
+      en: 'Brazil National NFS-e & IBS/CBS Integration (NT 009) · allanmxr',
     },
     seoDescription: {
       pt: 'Adequação de backend para NFS-e Padrão Nacional, DPS no leiaute NT 009, IBS/CBS, NBS, cClassTrib e custódia segura de certificado A1 em escopo fechado.',
@@ -371,8 +371,8 @@ export const services: ServiceOffer[] = [
       en: 'Payments Engineering: Pix, Pix Automático, Stripe & Fault-Tolerant Webhooks',
     },
     seoTitle: {
-      pt: 'Integração Pix Automático, Stripe e Webhooks em Produção · Allan Marcelino',
-      en: 'Pix Automático, Stripe & Production Webhooks Integration · Allan Marcelino',
+      pt: 'Integração Pix Automático, Stripe e Webhooks · allanmxr',
+      en: 'Pix Automático, Stripe & Production Webhooks · allanmxr',
     },
     seoDescription: {
       pt: 'Implementação de billing recorrente, Pix Automático, Stripe, Woovi, split, idempotência, webhooks seguros e conciliação em Node.js e TypeScript.',
