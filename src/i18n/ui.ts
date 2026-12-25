@@ -50,7 +50,7 @@ const pt = {
   homeServicesLead:
     'Desenvolvo sites rápidos, softwares sob medida e entregas fechadas de backend para empresas, agências no-code/n8n, ERPs e SaaS, de forma assíncrona e com nota fiscal PJ.',
   servicesRegionsNote:
-    'Atendimento em Barueri/Alphaville (SP), Zona Oeste do RJ (Santa Cruz, Campo Grande, Bangu), Baixada Fluminense (Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí, Seropédica) e remoto para todo o Brasil.',
+    'Atendimento 100% remoto para todo o Brasil e exterior, além de presença regional em São Paulo (Barueri, Alphaville e Grande SP) e Rio de Janeiro (Santa Cruz, Campo Grande, Bangu, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí e Seropédica).',
   homeServicesAll: 'Ver todos os serviços e pedir orçamento',
 
   breadcrumbLabel: 'Navegação',
@@ -255,7 +255,7 @@ const en: typeof pt = {
   homeServicesLead:
     'I build fast websites, custom web software and fixed-scope backend deliveries for businesses, no-code/n8n agencies, ERPs and SaaS teams.',
   servicesRegionsNote:
-    'Serving Barueri/Alphaville (SP), West Rio (Santa Cruz, Campo Grande, Bangu), Baixada Fluminense (Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí, Seropédica) and remote clients across Brazil.',
+    '100% remote delivery across Brazil and worldwide, plus local presence in São Paulo (Barueri, Alphaville and Greater SP) and Rio de Janeiro (Santa Cruz, Campo Grande, Bangu, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí and Seropédica).',
   homeServicesAll: 'See all services and request a quote',
 
   breadcrumbLabel: 'Breadcrumb',

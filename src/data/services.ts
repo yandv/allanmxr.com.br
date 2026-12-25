@@ -27,6 +27,7 @@ export interface ServiceOffer {
 }
 
 export const serviceAreas = [
+  { '@type': 'Country', name: 'Brasil' },
   { '@type': 'City', name: 'Barueri', containedInPlace: { '@type': 'State', name: 'São Paulo' } },
   { '@type': 'Place', name: 'Alphaville, Barueri - SP' },
   { '@type': 'City', name: 'Osasco', containedInPlace: { '@type': 'State', name: 'São Paulo' } },
@@ -43,37 +44,36 @@ export const serviceAreas = [
   { '@type': 'City', name: 'Queimados', containedInPlace: { '@type': 'State', name: 'Rio de Janeiro' } },
   { '@type': 'City', name: 'Itaguaí', containedInPlace: { '@type': 'State', name: 'Rio de Janeiro' } },
   { '@type': 'City', name: 'Seropédica', containedInPlace: { '@type': 'State', name: 'Rio de Janeiro' } },
-  { '@type': 'Country', name: 'Brasil' },
 ];
 
 export const services: ServiceOffer[] = [
   {
     slug: 'sites-e-sistemas-sob-medida',
-    eyebrow: { pt: 'Barueri/SP · Zona Oeste e Baixada RJ · Remoto Brasil', en: 'Barueri/SP · West Rio & Baixada RJ · Remote Brazil' },
+    eyebrow: { pt: 'Sites & Software sob medida · Todo o Brasil', en: 'Custom Websites & Software · Remote Worldwide' },
     shortTitle: { pt: 'Criação de sites e softwares sob medida', en: 'Custom websites and web software' },
     title: {
-      pt: 'Criação de sites rápidos e softwares sob medida para empresas em Barueri/SP e no RJ',
-      en: 'Fast websites and custom web software for businesses in Barueri/SP and Rio de Janeiro',
+      pt: 'Criação de sites rápidos e softwares sob medida',
+      en: 'Fast websites and custom web software',
     },
     seoTitle: {
-      pt: 'Criação de Sites e Sistemas Sob Medida · Barueri/SP, Zona Oeste e Baixada Fluminense (RJ) · Allan Marcelino',
-      en: 'Custom Websites & Web Software · Barueri/SP & Rio de Janeiro · Allan Marcelino',
+      pt: 'Criação de Sites e Softwares Sob Medida · Allan Marcelino',
+      en: 'Custom Websites & Web Software · Allan Marcelino',
     },
     seoDescription: {
-      pt: 'Sites rápidos e softwares sob medida para empresas em Barueri/SP, Campo Grande, Santa Cruz, Nova Iguaçu, Duque de Caxias, Nilópolis, Itaguaí e Seropédica.',
-      en: 'Fast websites and custom web software for companies in Barueri/SP, West Rio (Santa Cruz, Campo Grande), Nova Iguaçu, Duque de Caxias, Nilópolis and Itaguaí.',
+      pt: 'Sites rápidos e softwares sob medida para empresas de todo o Brasil, com atendimento remoto e base em Barueri/SP, Zona Oeste e Baixada Fluminense (RJ).',
+      en: 'Fast websites and custom web software for companies across Brazil and worldwide, remote-first with local presence in Barueri/SP and Rio de Janeiro.',
     },
     cardSummary: {
-      pt: 'Sites institucionais rápidos, landing pages que aparecem no Google e sistemas web sob medida para empresas de Barueri/SP, Zona Oeste do RJ (Santa Cruz, Campo Grande) e Baixada Fluminense (Nova Iguaçu, Duque de Caxias, Nilópolis, Itaguaí, Seropédica e região).',
-      en: 'Fast business websites, SEO-ready landing pages and custom web apps for companies in Barueri/SP, West Rio (Santa Cruz, Campo Grande) and Baixada Fluminense (Nova Iguaçu, Duque de Caxias, Nilópolis, Itaguaí, Seropédica and nearby).',
+      pt: 'Sites institucionais rápidos, landing pages que aparecem no Google e sistemas web sob medida com código próprio, WhatsApp, Pix e NFS-e para empresas de todo o Brasil.',
+      en: 'Fast business websites, SEO-ready landing pages and custom web apps with clean owned code, WhatsApp, Pix and invoicing for companies nationwide.',
     },
     lead: {
       pt: 'Se sua empresa precisa de um site profissional que realmente carrega rápido e aparece no Google, ou de um software sob medida para sair das planilhas (painel administrativo, agendamento, cadastro de clientes, WhatsApp, Pix e NFS-e), eu construo de ponta a ponta com código próprio, sem templates lentos nem mensalidade presa em agência.',
       en: 'Whether your business needs a fast, SEO-ready website that ranks on Google or custom software to replace spreadsheets (admin dashboard, scheduling, CRM, WhatsApp, Pix and invoicing), I build it end to end with clean owned code.',
     },
     audience: {
-      pt: 'Empresas, clínicas, escritórios, comércios e prestadores de serviço em Barueri/Alphaville (SP), Santa Cruz, Campo Grande, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí, Seropédica (RJ) e todo o Brasil.',
-      en: 'Businesses, clinics, offices and service providers in Barueri/Alphaville (SP), Santa Cruz, Campo Grande, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí, Seropédica (RJ) and across Brazil.',
+      pt: 'Empresas, startups, clínicas, escritórios, comércios e prestadores de serviço em todo o Brasil (atendimento 100% remoto, além de presença regional em São Paulo e Rio de Janeiro).',
+      en: 'Businesses, startups, clinics, offices and service providers across Brazil and worldwide (remote-first, plus local presence in São Paulo and Rio de Janeiro).',
     },
     timeline: { pt: '1 a 4 semanas conforme escopo', en: '1 to 4 weeks depending on scope' },
     engagement: { pt: 'Escopo e preço fechados · Código seu · Nota fiscal PJ', en: 'Fixed scope & price · You own the code · B2B invoice' },
@@ -122,10 +122,10 @@ export const services: ServiceOffer[] = [
     ],
     faqs: [
       {
-        question: { pt: 'Você atende empresas da Zona Oeste, Baixada Fluminense (RJ) e Barueri/SP?', en: 'Do you serve businesses in West Rio, Baixada Fluminense (RJ) and Barueri (SP)?' },
+        question: { pt: 'Você atende clientes de qualquer região do Brasil ou só de SP e RJ?', en: 'Do you work with clients anywhere or only in SP and RJ?' },
         answer: {
-          pt: 'Sim. Atuo entre Barueri/Alphaville (SP) e a Zona Oeste do Rio de Janeiro e Baixada Fluminense (Santa Cruz, Campo Grande, Bangu, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí e Seropédica), além de atender projetos 100% remotos para todo o Brasil.',
-          en: 'Yes. I split time between Barueri/Alphaville (SP) and West Rio / Baixada Fluminense (Santa Cruz, Campo Grande, Bangu, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí and Seropédica), plus fully remote clients nationwide.',
+          pt: 'Atendo empresas de todo o Brasil e do exterior de forma 100% remota, sem restrição geográfica. Além do atendimento remoto, tenho presença regional em São Paulo (Barueri, Alphaville, Osasco, Santana de Parnaíba e Grande SP) e no Rio de Janeiro (Santa Cruz, Campo Grande, Bangu, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí e Seropédica).',
+          en: 'I work 100% remotely with clients across all of Brazil and worldwide, with no geographic restriction. On top of remote delivery, I also have local presence in São Paulo (Barueri, Alphaville, Osasco, Santana de Parnaíba and Greater SP) and Rio de Janeiro (Santa Cruz, Campo Grande, Bangu, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí and Seropédica).',
         },
       },
       {
@@ -148,8 +148,8 @@ export const services: ServiceOffer[] = [
       en: '[Service] Custom website or software project',
     },
     emailHint: {
-      pt: 'Ex.: Tenho uma empresa em Campo Grande/RJ (ou Barueri/SP) e preciso de um site profissional ou de um sistema interno para gerenciar pedidos e clientes.',
-      en: 'E.g., I run a business in Barueri/SP (or Rio de Janeiro) and need a fast website or custom internal web app.',
+      pt: 'Ex.: Preciso de um site rápido para minha empresa ou de um sistema interno sob medida para gerenciar pedidos, clientes e cobranças.',
+      en: 'E.g., I need a fast website for my company or a custom internal web app to manage orders, clients and billing.',
     },
   },
   {
