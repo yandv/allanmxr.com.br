@@ -7,6 +7,7 @@ export type Text = string | Record<Locale, string>;
 export const localize = (locale: Locale) => (value: Text) => (typeof value === 'string' ? value : value[locale]);
 
 export const projectPath = (id: string) => `/projects/${id}`;
+export const servicePath = (slug: string) => `/servicos/${slug}`;
 
 const pt = {
   htmlLang: 'pt-BR',
@@ -17,6 +18,7 @@ const pt = {
   home: 'Início',
   mainNav: 'Principal',
   languageNav: 'Idioma',
+  navServices: 'Serviços',
   navProjects: 'Projetos',
   navJourney: 'Trajetória',
   navResume: 'Currículo',
@@ -39,8 +41,70 @@ const pt = {
   heroFocus: ['Full Stack', 'TypeScript', 'Node.js', 'React', 'PostgreSQL', 'Java/Spring', 'Pagamentos', 'IA', 'Cloudflare'],
   heroInvite: 'Gosto de conversar sobre produto, arquitetura e bons desafios. Me chama.',
   downloadResume: 'Baixar currículo',
+  hireServices: 'Contratar serviços',
   talkToMe: 'Falar comigo',
   viewResume: 'Ver currículo completo',
+
+  homeServicesBadge: 'Disponível para escopo fechado · PJ',
+  homeServicesTitle: 'Precisa resolver um gargalo técnico em produção?',
+  homeServicesLead:
+    'Desenvolvo sites rápidos, softwares sob medida e entregas fechadas de backend para empresas, agências no-code/n8n, ERPs e SaaS, de forma assíncrona e com nota fiscal PJ.',
+  servicesRegionsNote:
+    'Atendimento em Barueri/Alphaville (SP), Zona Oeste do RJ (Santa Cruz, Campo Grande, Bangu), Baixada Fluminense (Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí, Seropédica) e remoto para todo o Brasil.',
+  homeServicesAll: 'Ver todos os serviços e pedir orçamento',
+
+  breadcrumbLabel: 'Navegação',
+  servicesSeoTitle: 'Serviços de Engenharia Backend, NFS-e e Pagamentos · Allan Marcelino',
+  servicesSeoDescription:
+    'Sites, softwares sob medida e backend (TypeScript, C#, Python, Rust, Java; AWS, Azure, Cloudflare, GCP): agências n8n/IA, NFS-e IBS/CBS e Pix/Stripe.',
+  servicesEyebrow: 'Escopo fechado · Assíncrono · NFS-e PJ',
+  servicesTitle: 'Serviços de engenharia para problemas que não podem falhar.',
+  servicesLead:
+    'Entro direto no código para resolver integrações críticas, backend para agências no-code/n8n, NFS-e na Reforma Tributária (IBS/CBS) e camadas de pagamento em produção.',
+  servicesHowTitle: 'Como funciona a contratação',
+  servicesHowSteps: [
+    {
+      title: 'Briefing direto por e-mail',
+      text: 'Você descreve o problema, stack atual e prazo. Sem formulário longo nem call desnecessária.',
+    },
+    {
+      title: 'Escopo e preço fechados',
+      text: 'Retorno em até 1 dia útil com plano técnico, entregáveis claros, prazo e valor fechado (com NFS-e PJ).',
+    },
+    {
+      title: 'Entrega em produção',
+      text: 'Trabalho assíncrono, PRs limpos ou microsserviço pronto, testes de falha e documentação para sua equipe.',
+    },
+  ],
+  servicesEmailSubject: '[Serviço] Orçamento de projeto técnico',
+  servicesEmailHint:
+    'Conte em poucas linhas o que precisa resolver, qual a stack atual e o prazo ideal.',
+  serviceCtaEmail: 'Pedir orçamento por e-mail',
+  serviceViewDetails: 'Ver escopo e pedir orçamento',
+  serviceMetaAudience: 'Para quem é',
+  serviceMetaTimeline: 'Prazo típico',
+  serviceMetaFormat: 'Formato',
+  serviceWhenTitle: 'Quando faz sentido me chamar',
+  serviceDeliverablesTitle: 'O que entra na entrega',
+  serviceProofTitle: 'Provas reais em produção',
+  serviceProofLead: 'Decisões técnicas e problemas parecidos que já resolvi e documentei aqui no site.',
+  serviceFaqTitle: 'Perguntas frequentes',
+  serviceOtherTitle: 'Outros serviços',
+  serviceFormBadge: 'Direto ao ponto · Resposta por e-mail',
+  serviceFormTitle: 'Manda o problema e eu te devolvo escopo e prazo.',
+  serviceFormLead: 'Preencha os 4 campos abaixo para abrir o e-mail já montado ou copie o resumo pronto para colar no seu Gmail/Outlook.',
+  serviceDirectEmailLabel: 'Se preferir, mande direto para:',
+  serviceFieldName: 'Seu nome',
+  serviceFieldNamePlaceholder: 'Ex.: Lucas Mendes',
+  serviceFieldCompany: 'Empresa ou agência (opcional)',
+  serviceFieldCompanyPlaceholder: 'Ex.: Agência Fluxo / ERP Saúde',
+  serviceFieldDeadline: 'Urgência / prazo',
+  serviceDeadlineOptions: ['Urgente (próximos 7 a 15 dias)', 'Este mês (até 30 dias)', 'Planejando para o próximo mês', 'Parceria recorrente para agência'],
+  serviceFieldContext: 'O que travou ou precisa entregar?',
+  serviceFormSubmit: 'Abrir e-mail pronto',
+  serviceFormCopy: 'Copiar briefing + e-mail',
+  serviceFormOpened: 'E-mail aberto no seu app padrão. Se usa webmail, clique em "Copiar briefing + e-mail".',
+  serviceFormCopied: 'Briefing e e-mail (allanmxr@gmail.com) copiados!',
 
   workTitle: 'Onde trabalho',
   currentJob: 'Emprego atual',
@@ -159,6 +223,7 @@ const en: typeof pt = {
   home: 'Home',
   mainNav: 'Main',
   languageNav: 'Language',
+  navServices: 'Services',
   navProjects: 'Projects',
   navJourney: 'Journey',
   navResume: 'Resume',
@@ -181,8 +246,70 @@ const en: typeof pt = {
   heroFocus: ['Full Stack', 'TypeScript', 'Node.js', 'React', 'PostgreSQL', 'Java/Spring', 'Payments', 'AI', 'Cloudflare'],
   heroInvite: 'Always happy to talk about product, architecture and hard problems.',
   downloadResume: 'Download resume',
+  hireServices: 'Hire services',
   talkToMe: 'Get in touch',
   viewResume: 'View full resume',
+
+  homeServicesBadge: 'Available for fixed-scope · B2B',
+  homeServicesTitle: 'Need a production bottleneck solved cleanly?',
+  homeServicesLead:
+    'I build fast websites, custom web software and fixed-scope backend deliveries for businesses, no-code/n8n agencies, ERPs and SaaS teams.',
+  servicesRegionsNote:
+    'Serving Barueri/Alphaville (SP), West Rio (Santa Cruz, Campo Grande, Bangu), Baixada Fluminense (Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí, Seropédica) and remote clients across Brazil.',
+  homeServicesAll: 'See all services and request a quote',
+
+  breadcrumbLabel: 'Breadcrumb',
+  servicesSeoTitle: 'Backend, Brazil NFS-e & Payments Engineering Services · Allan Marcelino',
+  servicesSeoDescription:
+    'Custom sites, software and backend (TypeScript, C#, Python, Rust, Java; AWS, Azure, Cloudflare, GCP): n8n/AI agencies, Brazil NFS-e IBS/CBS & Pix/Stripe.',
+  servicesEyebrow: 'Fixed scope · Async-first · B2B invoice',
+  servicesTitle: 'Engineering services for systems that cannot fail.',
+  servicesLead:
+    'Hands-on backend delivery for no-code/n8n agencies, Brazil National NFS-e & Tax Reform (IBS/CBS), and fault-tolerant Pix/Stripe payment layers.',
+  servicesHowTitle: 'How working together works',
+  servicesHowSteps: [
+    {
+      title: 'Direct email brief',
+      text: 'Send the problem, current stack and target timeline. No long forms or unnecessary calls.',
+    },
+    {
+      title: 'Fixed scope & price',
+      text: 'I reply within 1 business day with a clear technical plan, deliverables, timeline and fixed price.',
+    },
+    {
+      title: 'Production delivery',
+      text: 'Async execution, clean PRs or standalone service, failure-mode tests and handoff documentation.',
+    },
+  ],
+  servicesEmailSubject: '[Service] Technical project inquiry',
+  servicesEmailHint:
+    'Briefly describe what you need built or fixed, your current stack and target timeline.',
+  serviceCtaEmail: 'Request a quote by email',
+  serviceViewDetails: 'See scope & request quote',
+  serviceMetaAudience: 'Built for',
+  serviceMetaTimeline: 'Typical timeline',
+  serviceMetaFormat: 'Format',
+  serviceWhenTitle: 'When it makes sense to bring me in',
+  serviceDeliverablesTitle: 'What is delivered',
+  serviceProofTitle: 'Real production proof',
+  serviceProofLead: 'Similar engineering problems I already solved and documented on this site.',
+  serviceFaqTitle: 'Frequently asked questions',
+  serviceOtherTitle: 'Other services',
+  serviceFormBadge: 'Straight to the point · Email reply',
+  serviceFormTitle: 'Send the problem and I will reply with scope and timeline.',
+  serviceFormLead: 'Fill the 4 fields below to open a pre-filled email or copy the formatted brief to paste into Gmail/Outlook.',
+  serviceDirectEmailLabel: 'Or email directly:',
+  serviceFieldName: 'Your name',
+  serviceFieldNamePlaceholder: 'E.g. Alex Silva',
+  serviceFieldCompany: 'Company or agency (optional)',
+  serviceFieldCompanyPlaceholder: 'E.g. Flow Agency / Acme SaaS',
+  serviceFieldDeadline: 'Timeline / urgency',
+  serviceDeadlineOptions: ['Urgent (next 7 to 15 days)', 'This month (within 30 days)', 'Planning for next month', 'Ongoing agency partnership'],
+  serviceFieldContext: 'What is blocked or needs to ship?',
+  serviceFormSubmit: 'Open pre-filled email',
+  serviceFormCopy: 'Copy brief + email',
+  serviceFormOpened: 'Opened in your mail app. Using webmail? Click "Copy brief + email".',
+  serviceFormCopied: 'Brief and email (allanmxr@gmail.com) copied!',
 
   workTitle: 'Where I work',
   currentJob: 'Current job',

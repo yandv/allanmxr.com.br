@@ -1,0 +1,194 @@
+---
+import { profile } from '../data/profile';
+import { ui, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  subject: string;
+  serviceName: string;
+  placeholder: string;
+  heading?: string;
+  lead?: string;
+}
+
+const { locale, subject, serviceName, placeholder, heading, lead } = Astro.props;
+const t = ui[locale];
+const formId = `brief-form-${serviceName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+---
+
+<section id="briefing" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
+  <div class="rounded-[1.75rem] border border-panel-line bg-panel px-6 py-10 text-on-panel sm:px-10 md:px-14 md:py-14">
+    <div class="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-start lg:gap-14">
+      <div>
+        <p class="inline-flex items-center gap-2 rounded-md bg-xp px-2.5 py-1 text-sm font-semibold text-on-xp">
+          <span class="size-2 bg-on-xp" aria-hidden="true" />
+          {t.serviceFormBadge}
+        </p>
+        <h2 class="mt-5 text-[clamp(2rem,4.5vw,3.15rem)] leading-[1.02] font-extrabold tracking-[-0.03em]">
+          {heading ?? t.serviceFormTitle}
+        </h2>
+        <p class="mt-4 max-w-md text-lg text-on-panel-soft">
+          {lead ?? t.serviceFormLead}
+        </p>
+        <div class="mt-8 border-t border-on-panel/20 pt-6 text-sm text-on-panel-soft">
+          <p>{t.serviceDirectEmailLabel}</p>
+          <a
+            href={`mailto:${profile.email}?subject=${encodeURIComponent(subject)}`}
+            class="on-panel-focus mt-1 inline-block font-display text-xl font-bold text-xp underline decoration-2 underline-offset-4 hover:decoration-4"
+          >
+            {profile.email}
+          </a>
+        </div>
+      </div>
+
+      <form
+        id={formId}
+        class="service-brief-form space-y-4"
+        data-email={profile.email}
+        data-subject={subject}
+        data-service={serviceName}
+        data-copied={t.serviceFormCopied}
+        data-copy-label={t.serviceFormCopy}
+        data-opened={t.serviceFormOpened}
+        data-locale={locale}
+      >
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for={`${formId}-name`} class="block text-sm font-semibold text-on-panel">{t.serviceFieldName}</label>
+            <input
+              id={`${formId}-name`}
+              name="name"
+              type="text"
+              required
+              autocomplete="name"
+              placeholder={t.serviceFieldNamePlaceholder}
+              class="on-panel-focus mt-1.5 w-full rounded-xl border border-on-panel/25 bg-black/20 px-4 py-3 text-on-panel placeholder:text-on-panel-soft/70"
+            />
+          </div>
+          <div>
+            <label for={`${formId}-company`} class="block text-sm font-semibold text-on-panel">{t.serviceFieldCompany}</label>
+            <input
+              id={`${formId}-company`}
+              name="company"
+              type="text"
+              autocomplete="organization"
+              placeholder={t.serviceFieldCompanyPlaceholder}
+              class="on-panel-focus mt-1.5 w-full rounded-xl border border-on-panel/25 bg-black/20 px-4 py-3 text-on-panel placeholder:text-on-panel-soft/70"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for={`${formId}-deadline`} class="block text-sm font-semibold text-on-panel">{t.serviceFieldDeadline}</label>
+          <select
+            id={`${formId}-deadline`}
+            name="deadline"
+            class="on-panel-focus mt-1.5 w-full rounded-xl border border-on-panel/25 bg-panel px-4 py-3 text-on-panel"
+          >
+            {t.serviceDeadlineOptions.map((option) => (
+              <option value={option}>{option}</option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label for={`${formId}-context`} class="block text-sm font-semibold text-on-panel">{t.serviceFieldContext}</label>
+          <textarea
+            id={`${formId}-context`}
+            name="context"
+            rows="4"
+            required
+            placeholder={placeholder}
+            class="on-panel-focus mt-1.5 w-full rounded-xl border border-on-panel/25 bg-black/20 px-4 py-3 text-on-panel placeholder:text-on-panel-soft/70"
+          ></textarea>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <button
+            type="submit"
+            class="on-panel-focus cursor-pointer rounded-xl bg-xp px-6 py-3 font-semibold text-on-xp hover:opacity-90"
+          >
+            {t.serviceFormSubmit}
+          </button>
+          <button
+            type="button"
+            data-copy-brief
+            class="on-panel-focus cursor-pointer rounded-xl border border-on-panel/40 px-5 py-3 font-semibold text-on-panel hover:bg-on-panel/10"
+          >
+            {t.serviceFormCopy}
+          </button>
+        </div>
+        <p data-form-status role="status" aria-live="polite" class="min-h-5 text-sm text-xp"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>
+  const forms = document.querySelectorAll<HTMLFormElement>('.service-brief-form');
+
+  const buildBrief = (form: HTMLFormElement) => {
+    const data = new FormData(form);
+    const isEn = form.dataset.locale === 'en';
+    const name = String(data.get('name') ?? '').trim();
+    const company = String(data.get('company') ?? '').trim();
+    const deadline = String(data.get('deadline') ?? '').trim();
+    const context = String(data.get('context') ?? '').trim();
+    const service = form.dataset.service ?? '';
+
+    const lines = isEn
+      ? [
+          `Hi Allan,`,
+          ``,
+          `Service: ${service}`,
+          `Name: ${name || '-'}`,
+          `Company / Agency: ${company || '-'}`,
+          `Timeline: ${deadline || '-'}`,
+          ``,
+          `Problem / Scope:`,
+          context || '-',
+        ]
+      : [
+          `Oi Allan,`,
+          ``,
+          `Serviço: ${service}`,
+          `Nome: ${name || '-'}`,
+          `Empresa / Agência: ${company || '-'}`,
+          `Prazo desejado: ${deadline || '-'}`,
+          ``,
+          `Contexto / O que precisa resolver:`,
+          context || '-',
+        ];
+
+    return {
+      email: form.dataset.email ?? 'allanmxr@gmail.com',
+      subject: company ? `${form.dataset.subject} (${company})` : (form.dataset.subject ?? ''),
+      body: lines.join('\n'),
+    };
+  };
+
+  for (const form of forms) {
+    const status = form.querySelector<HTMLElement>('[data-form-status]');
+    const copyButton = form.querySelector<HTMLButtonElement>('[data-copy-brief]');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const { email, subject, body } = buildBrief(form);
+      const href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = href;
+      if (status) status.textContent = form.dataset.opened ?? '';
+    });
+
+    copyButton?.addEventListener('click', async () => {
+      const { email, subject, body } = buildBrief(form);
+      const fullText = `Para: ${email}\nAssunto: ${subject}\n\n${body}`;
+      try {
+        await navigator.clipboard.writeText(fullText);
+        if (status) status.textContent = form.dataset.copied ?? '';
+      } catch {
+        if (status) status.textContent = email;
+      }
+    });
+  }
+</script>

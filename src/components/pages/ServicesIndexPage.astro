@@ -1,0 +1,130 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ServiceEmailForm from '../ServiceEmailForm.astro';
+import { profile } from '../../data/profile';
+import { services } from '../../data/services';
+import { localize, servicePath, ui, type Locale } from '../../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui[locale];
+const text = localize(locale);
+const pageUrl = new URL('/servicos', Astro.site).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': pageUrl,
+      url: pageUrl,
+      name: t.servicesSeoTitle,
+      description: t.servicesSeoDescription,
+      inLanguage: t.htmlLang,
+      isPartOf: { '@id': new URL('/#website', Astro.site).href },
+      about: { '@id': new URL('/#person', Astro.site).href },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: t.home, item: new URL('/', Astro.site).href },
+        { '@type': 'ListItem', position: 2, name: t.navServices, item: pageUrl },
+      ],
+    },
+    {
+      '@type': 'ItemList',
+      name: t.servicesTitle,
+      itemListElement: services.map((service, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        url: new URL(servicePath(service.slug), Astro.site).href,
+        name: text(service.title),
+      })),
+    },
+  ],
+};
+---
+
+<Layout
+  locale={locale}
+  title={t.servicesSeoTitle}
+  description={t.servicesSeoDescription}
+  jsonLd={jsonLd}
+>
+  <section class="mx-auto max-w-6xl px-4 pt-6 pb-16 sm:px-6 md:pt-12 md:pb-20">
+    <nav aria-label={t.breadcrumbLabel} class="text-sm text-ink-soft">
+      <a href="/" class="hover:text-ink">{t.home}</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span class="font-semibold text-ink">{t.navServices}</span>
+    </nav>
+
+    <div class="mt-6 max-w-3xl">
+      <p class="inline-flex items-center gap-2 rounded-md bg-xp px-2.5 py-1 text-sm font-semibold text-on-xp">
+        {t.servicesEyebrow}
+      </p>
+      <h1 class="mt-4 text-[clamp(2.25rem,5.2vw,4rem)] leading-[1.01] font-extrabold tracking-[-0.035em]">
+        {t.servicesTitle}
+      </h1>
+      <p class="mt-5 text-lg text-ink-soft">{t.servicesLead}</p>
+      <div class="mt-7 flex flex-wrap items-center gap-3">
+        <a href="#briefing" class="rounded-xl bg-cta px-6 py-3 font-semibold text-on-cta hover:opacity-90">
+          {t.serviceCtaEmail}
+        </a>
+        <a href={`mailto:${profile.email}?subject=${encodeURIComponent(t.servicesEmailSubject)}`} class="rounded-xl border border-ink px-6 py-3 font-semibold hover:bg-surface">
+          {profile.email}
+        </a>
+      </div>
+      <p class="mt-5 text-sm text-ink-soft">{t.servicesRegionsNote}</p>
+    </div>
+
+    <ul class="mt-14 grid gap-5 md:grid-cols-2">
+      {services.map((service) => (
+        <li>
+          <a
+            href={servicePath(service.slug)}
+            class="group flex h-full flex-col rounded-[1.75rem] border border-line bg-surface p-6 transition-colors hover:border-ink sm:p-8"
+          >
+            <span class="text-sm font-semibold text-accent">{text(service.eyebrow)}</span>
+            <h2 class="mt-3 text-2xl leading-snug font-bold decoration-accent decoration-2 underline-offset-4 group-hover:underline">
+              {text(service.shortTitle)}
+            </h2>
+            <p class="mt-4 text-ink-soft">{text(service.cardSummary)}</p>
+            <p class="mt-5 text-sm font-semibold text-ink">{text(service.timeline)}</p>
+            <p class="mt-2 text-xs text-ink-soft">{service.stack.slice(0, 5).join(' · ')}</p>
+            <span class="mt-auto flex items-center gap-2 pt-6 font-semibold">
+              {t.serviceViewDetails}
+              <svg viewBox="0 0 24 24" class="size-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="border-t border-line">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
+      <h2 class="text-[clamp(1.75rem,4vw,2.75rem)]">{t.servicesHowTitle}</h2>
+      <ol class="mt-10 grid gap-8 md:grid-cols-3">
+        {t.servicesHowSteps.map((step, index) => (
+          <li class="border-t-2 border-ink pt-4">
+            <p class="font-pixel text-lg text-accent">0{index + 1}</p>
+            <h3 class="mt-3 text-xl">{step.title}</h3>
+            <p class="mt-2 text-ink-soft">{step.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <ServiceEmailForm
+    locale={locale}
+    subject={t.servicesEmailSubject}
+    serviceName={t.servicesTitle}
+    placeholder={t.servicesEmailHint}
+  />
+</Layout>

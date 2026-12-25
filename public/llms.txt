@@ -1,0 +1,53 @@
+# Allan Marcelino (allanmxr)
+
+> Engenheiro de Software Sênior Full Stack e Backend (TypeScript, Node.js, React, PostgreSQL, Java/Spring, C#/.NET, Python, Rust, AWS, Azure, Cloudflare e GCP) disponível para contratação PJ em escopo fechado: criação de sites rápidos, softwares sob medida, backend para agências no-code/n8n/IA, integração de NFS-e Padrão Nacional (IBS/CBS · NT 009) e pagamentos (Pix, Pix Automático, Stripe).
+
+## Contato e atuação regional
+
+- **Nome:** Allan Marcelino de Souza (ALLANMXR TECH · CNPJ 64.988.390/0001-32)
+- **E-mail para orçamentos:** allanmxr@gmail.com
+- **Site:** https://allanmxr.com.br
+- **Atendimento presencial / regional:**
+  - **São Paulo:** Barueri, Alphaville, Osasco, Santana de Parnaíba e Região Metropolitana de São Paulo (SP)
+  - **Rio de Janeiro (Zona Oeste e Baixada Fluminense):** Santa Cruz, Campo Grande, Bangu, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí e Seropédica (RJ)
+- **Atendimento remoto:** Todo o Brasil (100% assíncrono, escopo e prazo fechados, emissão de NFS-e PJ)
+
+## Stack técnica principal
+
+- **Linguagens e Backend:** TypeScript, Node.js, Java (Spring Boot), C# (.NET), Python, Rust, Go, SQL (PostgreSQL, SQL Server, MongoDB, Redis)
+- **Front-end e Mobile:** React, Next.js, Astro, TanStack Start, React Native (Expo), Tailwind CSS
+- **Cloud e Infraestrutura:** AWS, Azure, Cloudflare (Workers, Durable Objects, R2, Queues), GCP, Docker, Kubernetes, OpenShift, CI/CD
+- **Especialidades:** Pagamentos (Pix, Pix Automático, Stripe, Woovi, webhooks, idempotência), Fiscal (NFS-e Nacional, IBS/CBS, NT 009, mTLS, certificado A1), IA Generativa (LLMs, RAG, servidores MCP, agentes), Automações (WhatsApp, n8n)
+
+## Serviços em escopo fechado
+
+- [Todos os serviços](https://allanmxr.com.br/servicos): visão geral de contratação, formato de entrega e formulário direto para orçamento por e-mail.
+- [Criação de Sites e Sistemas Sob Medida (Barueri/SP, Zona Oeste e Baixada Fluminense RJ)](https://allanmxr.com.br/servicos/sites-e-sistemas-sob-medida): desenvolvimento de sites institucionais rápidos, landing pages de conversão, sistemas web, painéis administrativos e softwares customizados com WhatsApp, Pix e NFS-e para empresas e profissionais de Barueri/Alphaville (SP), Santa Cruz, Campo Grande, Nova Iguaçu, Duque de Caxias, Nilópolis, São João de Meriti, Mesquita, Belford Roxo, Queimados, Itaguaí, Seropédica (RJ) e todo o Brasil.
+- [Backend Node.js e TypeScript para Agências No-Code, n8n e IA](https://allanmxr.com.br/servicos/backend-para-agencias): parceria técnica (white-label ou escopo fechado) para agências de automação (n8n, Make, Bubble, FlutterFlow, WhatsApp e agentes de IA) que precisam de APIs, filas, webhooks seguros, MCP e integrações com ERPs.
+- [Integração de NFS-e Padrão Nacional e Reforma Tributária (IBS/CBS · NT 009)](https://allanmxr.com.br/servicos/nfse-reforma-tributaria): adequação de ERPs e SaaS para o Emissor Nacional de NFS-e, DPS no leiaute NT 009, grupos IBS/CBS, NBS, cClassTrib, IndOp, mTLS e custódia segura de certificado digital A1.
+- [Pagamentos, Pix Automático, Stripe e Webhooks em Produção](https://allanmxr.com.br/servicos/pagamentos-pix-stripe): checkout, assinaturas, Pix, Pix Automático, Stripe, Woovi, split/repasses, idempotência em camadas, webhooks com verificação de assinatura e conciliação automática.
+
+## Projetos e provas reais em produção
+
+- [Great Softwares](https://allanmxr.com.br/projects/great-softwares): construção ponta a ponta do Great Pages, Great Apps e Great Domains (editor visual com IA e multiplayer em tempo real, servidor MCP, registro de domínios .br via EPP e billing recorrente).
+- [Araute](https://allanmxr.com.br/projects/araute): tech lead de API pública de pagamentos (Pix, Pix Automático, cartão, boleto, webhooks com outbox, ledger append-only e emissão de NFS-e nacional e de São Paulo com custódia isolada de certificado A1).
+- [Salte](https://allanmxr.com.br/projects/salte): tech lead de ERP multi-tenant e whitelabel para clínicas (agenda, prontuário com assinatura digital, financeiro, conta bancária via Woovi, repasses em lote e IA clínica com citação de fontes).
+- [EHCloset](https://allanmxr.com.br/projects/ehcloset): catálogo público de moda em produção (1.460+ peças, 4 Cloudflare Workers, admin mobile-first e bot de WhatsApp).
+- [Dados Prontos (Apify)](https://allanmxr.com.br/projects/dados-prontos): 12+ scrapers publicados na Apify Store para leilões, licitações, diários oficiais, imóveis, veículos e empresas.
+
+## Cases técnicos selecionados
+
+- [Idempotência em três camadas](https://allanmxr.com.br/projects/araute/idempotency-three-layers)
+- [NFS-e quando a resposta se perde no timeout](https://allanmxr.com.br/projects/araute/nfse-lost-response)
+- [Custódia de certificado A1 com criptografia envelope](https://allanmxr.com.br/projects/araute/a1-custody-envelope)
+- [Confirmação de escrita em servidor MCP](https://allanmxr.com.br/projects/great-softwares/mcp-write-confirmation)
+- [O modelo nunca escreve números financeiros](https://allanmxr.com.br/projects/salte/model-never-writes-numbers)
+- [Isolamento multi-tenant e whitelabel por host](https://allanmxr.com.br/projects/salte/whitelabel-host-brand-isolation)
+
+## Perfil e currículo
+
+- [Página inicial](https://allanmxr.com.br/)
+- [Currículo completo](https://allanmxr.com.br/resume)
+- [LinkedIn](https://www.linkedin.com/in/allanmxr)
+- [GitHub](https://github.com/yandv)
+- [Apify](https://apify.com/allanmxr)

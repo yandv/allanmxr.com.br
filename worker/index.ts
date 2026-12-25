@@ -6,6 +6,7 @@ type Lang = 'pt' | 'en';
 
 const legacyPaths: Record<string, string> = {
   '/curriculo': '/resume',
+  '/services': '/servicos',
   '/allan-marcelino-curriculo.pdf': '/allan-marcelino-resume-pt.pdf',
   '/allan-marcelino-resume.pdf': '/allan-marcelino-resume-en.pdf',
 };

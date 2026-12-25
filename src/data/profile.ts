@@ -240,7 +240,7 @@ export const scrapers: Scraper[] = [
 ];
 
 export const skills: { area: Text; items: Text[] }[] = [
-  { area: { pt: 'Linguagens', en: 'Programming languages' }, items: ['TypeScript', 'JavaScript', 'Java', 'Python', 'SQL', 'C#', 'Go', 'R'] },
+  { area: { pt: 'Linguagens', en: 'Programming languages' }, items: ['TypeScript', 'JavaScript', 'Java', 'C#', 'Python', 'Rust', 'SQL', 'Go', 'R'] },
   { area: 'Front-end', items: ['React', 'Next.js', 'React Native (Expo)', 'TanStack Start', 'Astro', 'Tailwind CSS', 'SCSS', 'React Hook Form'] },
   {
     area: 'Back-end',
